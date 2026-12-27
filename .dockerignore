@@ -15,6 +15,7 @@ db/
 .devcontainer
 node_modules/
 packages/*/node_modules
+packages-private/
 redis/
 files/
 fluent-emojis/
